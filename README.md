@@ -228,9 +228,9 @@ This is a personal learning repository, but suggestions, corrections, and feedba
 
 ---
 
-## 📄 License
+<!-- ## 📄 License
 
-This project is licensed under the [MIT License](LICENSE) — feel free to use these notes and examples for your own learning.
+This project is licensed under the [MIT License](LICENSE) — feel free to use these notes and examples for your own learning. -->
 
 ---
 
